@@ -7,6 +7,7 @@
 分野ごとに分けています。各分野の `▶` をクリックすると、表を開閉できます。
 
 - [RAG と検索](#rag-と検索)(7 本): RAG、reranking、ファインチューニング、法務への応用
+- [推論](#推論)(1 本): 潜在的な多段推論
 - [表現学習](#表現学習)(1 本): JEPA、マルチモーダルの表現
 
 ### RAG と検索
@@ -23,6 +24,17 @@
 | 2024 | [EfficientRAG: Efficient Retriever for Multi-Hop Question Answering](2024-efficientrag/) | RAG, 多段検索, 軽量な検索器 | 要約 + 純 Python の中核実装 + 縮小再現 (Modal/Qwen2.5-7B、deberta-v3-large、HotpotQA・2Wiki・MuSiQue) |
 | 2024 | [RankRAG: Unifying Context Ranking with Retrieval-Augmented Generation in LLMs](2024-rankrag/) | RAG, reranking, instruction-tuning | 要約 + 小規模実装 (numpy) + 縮小再現 2 種 (Modal/Qwen2.5。SQuAD・MS MARCO と、gold 文脈つき HotpotQA) |
 | 2024 | [RAFT: Adapting Language Model to Domain Specific RAG](2024-raft/) | RAG, ドメイン適応, ファインチューニング | 要約 + 小規模検証 (numpy) + 縮小再現 (Modal/Qwen2.5-0.5B) |
+
+</details>
+
+### 推論
+
+<details open>
+<summary>1 本(クリックで開閉)</summary>
+
+| 年 | タイトル | タグ | メモ・実装 |
+|----|----------|------|-----------|
+| 2024 | [Do Large Language Models Latently Perform Multi-Hop Reasoning?](2024-latent-multihop/) | 推論, 潜在的な多段推論, 内部機構 | 要約 + 純 Python の中核実装 + 縮小再現 (Modal/Qwen2.5 0.5B〜14B、公開データ TwoHopFact) |
 
 </details>
 
