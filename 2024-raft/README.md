@@ -1,7 +1,7 @@
 # RAFT: Adapting Language Model to Domain Specific RAG
 
 - 著者: Tianjun Zhang, Shishir G. Patil, Naman Jain, Sheng Shen, Matei Zaharia, Ion Stoica, Joseph E. Gonzalez (UC Berkeley)
-- 年: 2024 (arXiv:2403.10132v2, 2024-06-05, Preprint Under Review)
+- 年: 2024 (arXiv:2403.10131v2, 2024-06-05, Preprint Under Review)
 - タグ: RAG, ドメイン適応, ファインチューニング, distractors, Chain-of-Thought
 
 ## 一言でいうと
@@ -169,4 +169,4 @@ python hotpot_mini/run_local.py                      # 本番規模 (train 3000 
 
 ## 参考
 
-- 論文: https://arxiv.org/abs/2403.10132
+- 論文: https://arxiv.org/abs/2403.10131
