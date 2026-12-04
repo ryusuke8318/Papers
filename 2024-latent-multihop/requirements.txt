@@ -1,0 +1,4 @@
+pytest>=8
+matplotlib>=3.8   # 図の作成(analyze.py)のみ
+# GPU 実行(torch 2.8.0 / transformers 4.57.1)は latent_mini/modal_app.py の image で固定している
+modal

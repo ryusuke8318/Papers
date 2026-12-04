@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+latent_mini/work/
+latent_mini/results/*_small.json
+latent_mini/results/pilot_*
+.pytest_cache/
