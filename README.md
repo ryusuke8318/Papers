@@ -6,17 +6,20 @@
 
 分野ごとに分けています。各分野の `▶` をクリックすると、表を開閉できます。
 
-- [RAG と検索](#rag-と検索)(7 本): RAG、reranking、ファインチューニング、法務への応用
+- [RAG と検索](#rag-と検索)(10 本): RAG、reranking、ファインチューニング、法務への応用
 - [推論](#推論)(1 本): 潜在的な多段推論
 - [表現学習](#表現学習)(1 本): JEPA、マルチモーダルの表現
 
 ### RAG と検索
 
 <details open>
-<summary>7 本(クリックで開閉)</summary>
+<summary>10 本(クリックで開閉)</summary>
 
 | 年 | タイトル | タグ | メモ・実装 |
 |----|----------|------|-----------|
+| 2026 | [GraphER: An Efficient Graph-Based Enrichment and Reranking Method for Retrieval-Augmented Generation](2026-grapher/) | RAG, reranking, グラフ, 検索の完全性 | 要約 + 純 Python の中核実装 + LLM を使わない縮小再現 (HotpotQA・2Wiki・MuSiQue、ローカル実行) |
+| 2026 | [Can David Beat Goliath? On Multi-Hop Reasoning with Resource-Constrained Agents](2026-david-grpo/) | RAG, GRPO, 検索エージェント, 小さな LLM | 要約 + 純 Python の中核実装 + 縮小再現 (Colab/Qwen2.5-0.5B、16GB 以内の学習) |
+| 2026 | [Retriever-Free Retrieval: Navigating Documents with Decision Models](2026-decisionrag/) | RAG, 階層的検索, decision model, reranking | 要約 + 純 Python の中核実装 + 縮小再現 (Modal/Qwen3-1.7B の判定モデル、SQuAD) |
 | 2026 | [ReasonRank: Empowering Passage Ranking with Strong Reasoning Ability](2026-reasonrank/) | reranking, 推論, GRPO, データ合成 | 要約 + 純 Python の中核実装 + 縮小再現 (Modal/Qwen2.5-1.5B・3B、HotpotQA) |
 | 2026 | [CatRAG: Breaking the Static Graph — Context-Aware Traversal for Robust Retrieval-Augmented Generation](2026-catrag/) | RAG, GraphRAG, Personalized PageRank, 多段検索 | 要約 + 純 Python の中核実装 + LLM を使わない縮小再現 (HotpotQA・2Wiki・MuSiQue、ローカル実行) |
 | 2026 | [RASER: Recoverability-Aware Selective Escalation Router for Multi-Hop Question Answering](2026-raser/) | RAG, 多段検索, ルーティング, 費用 | 要約 + 純 Python の中核実装 + 縮小再現 (Modal/Qwen2.5-3B・7B、MuSiQue・2Wiki・HotpotQA) |
