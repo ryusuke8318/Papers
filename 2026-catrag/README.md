@@ -84,7 +84,6 @@ HippoRAG 2 のグラフ(語句節点、段落節点、語句間の関係辺・�
 - 開発用の質問(評価用とは別の 200 問。SA-RAG の再調整だけ 60 問)で、次だけを選びました: static の λ (0.1 / 0.3 / 1 / 3) と k_fact (5 / 10 / 20)、CatRAG の順位の上限 (5-50-500 / 10-100-1000 / 20-200-2000 / 50-500-5000) と r_key (10 / 20 / 50)、SA-RAG の (c, τ, γ)。基準は dev の Recall@5 + FCR@5。論文の値 (ε = 0.2、β = 2.5、N_seed = 5、K_edge = 15、d = 0.5) は動かしていません。選んだ値は `catrag_mini/results/tuned_params_*.json` にあります。λ と r_key は探索範囲の端 (λ = 0.1、r_key = 50) が選ばれました。範囲の外に、より良い値がある可能性があります。
 - 指標: Recall@2/5、FCR@2/5、JSR\*@5。質問ごとの値を JSON に保存し、平均の 95% ブートストラップ区間(5,000 回の再抽出)と、静的 PPR との対応ありの差の区間を出しています。区間が 0 をまたぐ差は、有意でないとして扱います。
 - 実行: `python catrag_mini/run.py --dataset hotpot --params catrag_mini/results/tuned_params_hotpot.json --out catrag_mini/results/hotpot.json`(2wiki、musique も同様)。`python catrag_mini/analyze.py` で `docs/tables.md` と `docs/main.svg` を作ります。
-- 費用・時間: すべてローカルで、Modal の費用は 0 です。グラフ構築と BM25 の前処理は 1 データあたり 3〜43 秒(埋め込みの計算は初回のみで、1 データあたり 1 分前後)、PPR は 1 質問・1 手法あたり約 0.04〜0.07 秒(500 問で 18〜33 秒)です。SA-RAG 風の実装が最も遅く、500 問で 190〜380 秒でした(再調整後の実装での値)。
 
 ### 結果
 
